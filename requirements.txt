@@ -1,0 +1,6 @@
+Pillow
+numpy
+pycryptodome
+streamlit
+scikit-image
+scipy
