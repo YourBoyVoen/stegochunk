@@ -2,6 +2,8 @@
 
 StegoChunk transfers a file by splitting it into chunks, encrypting each chunk, and embedding the encrypted data into separate cover images. It provides a Streamlit web UI and a command-line interface (CLI).
 
+For system-flow and diagram-design reference, see [`README_FLOW.md`](README_FLOW.md).
+
 ## Requirements
 
 - Python 3
